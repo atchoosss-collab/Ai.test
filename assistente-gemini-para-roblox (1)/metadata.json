@@ -1,0 +1,5 @@
+{
+  "name": "Assistente Gemini para Roblox",
+  "description": "Um assistente poderoso baseado em IA para desenvolvedores Roblox. Gere, otimize e explique scripts Luau usando o Gemini.",
+  "requestFramePermissions": []
+}
